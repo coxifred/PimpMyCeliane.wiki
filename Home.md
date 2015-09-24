@@ -7,5 +7,10 @@ Numbers of existings switchs are either expansives (zwave) either risky for roll
 
 From base of simple NodeMcu (ESP8266) Module and Legrand Celiane wall switch, we're going to Pimp my Celiane Switch !
 
+All starts with a virtual overview : 
+
+![virtualOverview](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/virtual.png?raw=true)
+
+
 
 
