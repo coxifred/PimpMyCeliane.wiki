@@ -1,6 +1,6 @@
 **Welcome to the PimpMyCeliane wiki!**
 
-
+![PimpMyCeliane](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/fond.png?raw=true)
 
 The purpose is to build an automated and wifi controlled rolling shutter switch.
 Numbers of existings switchs are either expansives (zwave) either risky for rolling shutter (chacon shortcuts), or simply closed protocols.
