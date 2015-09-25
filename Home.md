@@ -2,6 +2,8 @@
 
 ![PimpMyCeliane](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/fond.png?raw=true)
 
+**Quick description**
+
 The purpose is to build an automated and wifi controlled rolling shutter switch.
 Numbers of existings switchs are either expansives (zwave) either risky for rolling shutter (chacon shortcuts), or simply closed protocols.
 
@@ -11,6 +13,11 @@ All starts with a virtual overview :
 
 ![virtualOverview](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/virtual.png?raw=true)
 
+**Features**
 
+Here are the indispensable features i have implemented :
 
+1. Control from switch wall, when you pushed a button, a http request is sended (over wifi) to a server of your choice. The action is displayed on OLED screen.
+
+![feature1](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/feature1.png?raw=true)
 
