@@ -7,9 +7,9 @@
 The purpose is to build an automated and wifi controlled rolling shutter switch.
 Numbers of existings switchs are either expansives (zwave) either risky for rolling shutter (chacon shortcuts), or simply closed protocols.
 
-From base of simple NodeMcu (ESP8266) Module and Legrand Celiane wall switch, we're going to Pimp my Celiane Switch !
+From base of simple NodeMcu (ESP8266) Module and Legrand Celiane wall switch, we're going to **Pimp my Celiane** Switch !
 
-_All starts with a virtual overview: _
+_All starts with a virtual overview:_
 
 ![virtualOverview](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/virtual.png?raw=true)
 
