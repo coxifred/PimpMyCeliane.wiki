@@ -9,13 +9,13 @@ Numbers of existings switchs are either expansives (zwave) either risky for roll
 
 From base of simple NodeMcu (ESP8266) Module and Legrand Celiane wall switch, we're going to Pimp my Celiane Switch !
 
-All starts with a virtual overview : 
+_All starts with a virtual overview: _
 
 ![virtualOverview](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/virtual.png?raw=true)
 
 **Features**
 
-Here are the indispensable features i have implemented :
+_Here are the indispensable features i have implemented:_
 
 1. Control from switch wall, when you pushed a button, a http request is sended (over wifi) to a server of your choice. The action is displayed on OLED screen.
 
