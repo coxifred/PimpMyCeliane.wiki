@@ -21,3 +21,6 @@ _Here are the indispensable features i have implemented:_
 
 ![feature1](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/feature1.png?raw=true)
 
+2. Control from remote, the NodeMcu connect to your network and provide a trivial website that allows you to up/down/stop your rolling shutter. The website is embedded into to ESP8266. You can choose wifi mode (Access Point or Station). The website allows you change id of switch, change function and restart.
+
+![feature2](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/feature2.png?raw=true)
