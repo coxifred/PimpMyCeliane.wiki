@@ -45,7 +45,7 @@ _Here are the indispensable features i have implemented:_
 
 ![feature7](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/feature7.png?raw=true)
 
-**## Installation**
+## **Installation**
 
 No more hole, just hide the box (nodeMcu, relay and power supply up to your Celiane Switch (behind your wall).
 The oled screen is linked with 4 small wires, very thin.
