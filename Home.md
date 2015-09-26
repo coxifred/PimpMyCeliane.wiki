@@ -57,3 +57,9 @@ The oled screen is linked with 4 small wires, very thin.
 Very simple, one file by switch (containing id and wifi information).
 
 ![configuration](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/configuration.png?raw=true)
+
+## **Hardware**
+
+Less than 25euros, found on known electronics websites.
+
+![hardware](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/hardware.png?raw=true)
