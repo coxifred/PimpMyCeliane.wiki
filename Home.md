@@ -32,3 +32,7 @@ _Here are the indispensable features i have implemented:_
 **4.Admin function from wallswitch**, allows you to control other devices (rolling shutter, light, ...). Each action is posted to you Homeautomation Box.
 
 ![feature4](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/feature4.png?raw=true)
+
+**5.Display some information on OLED**, allows you display some data (T°, %humidity, mp3 played, etc ..) on the remote OLED Screen via a HTTP request.
+
+![feature5](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/feature5.png?raw=true)
