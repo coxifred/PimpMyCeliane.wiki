@@ -51,3 +51,9 @@ No more hole, just hide the box(red) (nodeMcu, relay and power supply up to your
 The oled screen is linked with 4 small wires, very thin.
 
 ![installation](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/installation.png?raw=true)
+
+## **Configuration**
+
+Very simple, one file by switch (containing id and wifi information).
+
+![configuration](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/configuration.png?raw=true)
