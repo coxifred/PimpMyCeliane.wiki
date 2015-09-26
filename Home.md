@@ -63,3 +63,7 @@ Very simple, one file by switch (containing id and wifi information).
 Less than 25euros, found on known electronics websites.
 
 ![hardware](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/hardware.png?raw=true)
+
+ Please note the 3Dmodel disc printed downloadable [here](https://github.com/coxifred/PimpMyCeliane/blob/master/3d_printed/obturateur.stl).
+
+ ![obturator](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/obturateur.jpg?raw=true)
