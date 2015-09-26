@@ -28,3 +28,7 @@ _Here are the indispensable features i have implemented:_
 **3.Control from application**, use wget, curl, or anything else who can generated a http request with GET parameters.
 
 ![feature3](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/feature3.png?raw=true)
+
+**4.Admin function from wallswitch**, allows you to control other devices (rolling shutter, light, ...). Each action is posted to you Homeautomation Box.
+
+![feature4](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/feature4.png?raw=true)
