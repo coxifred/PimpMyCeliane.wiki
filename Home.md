@@ -25,6 +25,6 @@ _Here are the indispensable features i have implemented:_
 
 ![feature2](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/feature2.png?raw=true)
 
-**3.Control from application**, use wget, curl, or anything else who generated a http request with GET parameters.
+**3.Control from application**, use wget, curl, or anything else who can generated a http request with GET parameters.
 
 ![feature3](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/feature3.png?raw=true)
