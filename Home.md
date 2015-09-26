@@ -1,8 +1,8 @@
-**Welcome to the PimpMyCeliane wiki!**
+### **Welcome to the PimpMyCeliane wiki!**
 
 ![PimpMyCeliane](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/fond.png?raw=true)
 
-**Quick description**
+## **Quick description**
 
 The purpose is to build an automated and wifi controlled rolling shutter switch.
 Numbers of existings switchs are either expansives (zwave) either risky for rolling shutter (chacon shortcuts), or simply closed protocols.
@@ -13,7 +13,7 @@ _All starts with a virtual overview:_
 
 ![virtualOverview](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/virtual.png?raw=true)
 
-**Features**
+## **Features**
 
 _Here are the indispensable features i have implemented:_
 
@@ -44,3 +44,10 @@ _Here are the indispensable features i have implemented:_
 **7.Control all switchs from one**, allows you to move all your rolling shutters from only one wall switch.
 
 ![feature7](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/feature7.png?raw=true)
+
+**## Installation**
+
+No more hole, just hide the box (nodeMcu, relay and power supply up to your Celiane Switch (behind your wall).
+The oled screen is linked with 4 small wires, very thin.
+
+![installation](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/installation.png?raw=true)
