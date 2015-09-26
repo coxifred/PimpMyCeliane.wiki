@@ -40,3 +40,7 @@ _Here are the indispensable features i have implemented:_
 **6.Up or Down for only 5 seconds**, allows you to move your rolling shutter not entirely, for example half-opened. Precise time for pressed button (1,2...x Seconds)
 
 ![feature6](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/feature6.png?raw=true)
+
+**7.Control all switchs from one**, allows you to move all your rolling shutters from only one wall switch.
+
+![feature7](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/feature7.png?raw=true)
