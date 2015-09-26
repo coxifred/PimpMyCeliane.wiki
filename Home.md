@@ -33,6 +33,10 @@ _Here are the indispensable features i have implemented:_
 
 ![feature4](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/feature4.png?raw=true)
 
-**5.Display some information on OLED**, allows you display some data (T°, %humidity, mp3 played, etc ..) on the remote OLED Screen via a HTTP request.
+**5.Display some information on OLED**, allows you to display some data (T°, %humidity, mp3 played, etc ..) on the remote OLED Screen via a HTTP request.
 
 ![feature5](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/feature5.png?raw=true)
+
+**6.Up or Down for only 5 seconds**, allows you to move your rolling shutter not entirely, for example half-opened. Precise time for pressed button (1,2...x Seconds)
+
+![feature6](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/feature6.png?raw=true)
