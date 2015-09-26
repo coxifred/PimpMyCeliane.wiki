@@ -68,6 +68,6 @@ Less than 25euros, found on known electronics websites.
 
  ![obturator](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/obturateur.jpg?raw=true)
 
-## **More stage dive**
+## **More stage dives**
 
- ![init](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/init.jpg?raw=true)
+ ![init](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/initNow.jpg?raw=true)
