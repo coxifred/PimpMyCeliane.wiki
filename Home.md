@@ -17,19 +17,19 @@ _All starts with a virtual overview:_
 
 _Here are the indispensable features i have implemented:_
 
-**1.Control from switch wall**, when you pushed a button, a http request is sended (over wifi) to a server of your choice. The action is displayed on OLED screen.
+**1.Control from switch wall**, when you push a button, a http request is sent (over wifi) to a server of your choice. The action is displayed on OLED screen.
 
 ![feature1](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/feature1.png?raw=true)
 
-**2.Control from remote**, the NodeMcu connect to your network and provide a trivial website that allows you to up/down/stop your rolling shutter. The website is embedded into to ESP8266. You can choose wifi mode (Access Point or Station). The website allows you change id of switch, change function and restart.
+**2.Control from remote**, the NodeMcu connect to your network and provide a trivial website that allows you to up/down/stop your rolling shutter. The website is embedded into to ESP8266. You can choose wifi mode (Access Point or Station). You can also change id of switch, switch function and restart.
 
 ![feature2](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/feature2.png?raw=true)
 
-**3.Control from application**, use wget, curl, or anything else who can generated a http request with GET parameters.
+**3.Control from application**, use wget, curl, or anything else who can generate a http request with GET parameters.
 
 ![feature3](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/feature3.png?raw=true)
 
-**4.Admin function from wallswitch**, allows you to control other devices (rolling shutter, light, ...). Each action is posted to you Homeautomation Box.
+**4.Admin function from wallswitch**, allows you to control other devices (like rolling shutter, light, ...). Each action is posted to you Homeautomation Box.
 
 ![feature4](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/feature4.png?raw=true)
 
@@ -64,7 +64,7 @@ Less than 25euros, found on known electronics websites.
 
 ![hardware](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/hardware.png?raw=true)
 
- Please note the 3Dmodel disc printed downloadable [here](https://github.com/coxifred/PimpMyCeliane/blob/master/3d_printed/obturateur.stl).
+ Please note the 3Dmodel disc viewable/downloadable [here](https://github.com/coxifred/PimpMyCeliane/blob/master/3d_printed/obturateur.stl).
 
  ![obturator](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/obturateur.jpg?raw=true)
 
