@@ -72,7 +72,7 @@ Less than 25euros, found on known electronics websites.
 
  ![init](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/initNow.jpg?raw=true)
 
-## **Shots of reality**
+## **Shots of reality (Proto #0)**
 
 The initial Legrand Celiane Switch:
 
