@@ -71,3 +71,43 @@ Less than 25euros, found on known electronics websites.
 ## **More stage dives**
 
  ![init](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/initNow.jpg?raw=true)
+
+## **Shots of reality**
+
+The initial Legrand Celiane Switch:
+
+![switch](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/switch.jpg?raw=true)
+
+The obturator (3D PRUSA I3 freshly printed and painted):
+
+![obt_real](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/obturator_real.jpg?raw=true)
+
+The original double deck Legrand Celiane :
+
+![deck](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/deck.jpg?raw=true)
+
+Backside with glue :
+
+![back_glue](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/back.jpg?raw=true)
+
+Oled with glue :
+
+![oled_glue](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/glue.jpg?raw=true)
+
+Main off :
+
+![main_off](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/main.jpg?raw=true)
+
+Main on (mcu on firstplan):
+
+![main_on](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/main_on.jpg?raw=true)
+
+Main on then down pushed (mcu on firstplan):
+
+![main_on_down](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/main_on_down.jpg?raw=true)
+
+Zoom Main on then down pushed (mcu on firstplan):
+
+![main_on_down_zoom](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/main_on_down_zoom.jpg?raw=true)
+
+
