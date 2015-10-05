@@ -84,7 +84,7 @@ The obturator (3D PRUSA I3 freshly printed and painted):
 
 The original double deck Legrand Celiane :
 
-![deck](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/deck.jpg?raw=true)
+![deck](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/double_deck.jpg?raw=true)
 
 Backside with glue :
 
