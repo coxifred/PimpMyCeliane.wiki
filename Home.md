@@ -66,7 +66,10 @@ Less than 25euros, found on known electronics websites.
 
  Please note the 3Dmodel disc viewable/downloadable [here](https://github.com/coxifred/PimpMyCeliane/blob/master/3d_printed/obturateur.stl).
 
- ![obturator](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/obturateur.jpg?raw=true)
+![obturator](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/obturateur.jpg?raw=true)
+
+## **Wiring**
+![wiring](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/wiring.jpg?raw=true)
 
 ## **More stage dives**
 
