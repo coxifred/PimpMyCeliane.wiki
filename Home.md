@@ -71,6 +71,12 @@ Less than 25euros, found on known electronics websites.
 ## **Wiring**
 ![wiring](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/wiring.jpg?raw=true)
 
+## **Adding MQTT Messages**
+
+Last update, adding mqtt message for each events.
+
+![mqtt](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/mqtt.png?raw=true)
+
 ## **More stage dives**
 
  ![init](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/initNow.jpg?raw=true)
