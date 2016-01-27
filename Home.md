@@ -120,3 +120,8 @@ Zoom Main on then down pushed (mcu on firstplan):
 ![main_on_down_zoom](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/main_on_down_zoom.jpg?raw=true)
 
 
+Next step PCB :100: 
+
+   Reduce space with Fritzing, and build some PCB, because actually, it's too big/difficult to hide behind a switch.
+
+![main_on_down_zoom](https://github.com/coxifred/PimpMyCeliane/blob/master/images_resources4wiki/frtizing.png?raw=true)
